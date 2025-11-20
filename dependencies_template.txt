@@ -1,0 +1,35 @@
+// ============================================
+// MVVM DEPENDENCIES TEMPLATE
+// Copy toàn bộ vào build.gradle.kts trong block dependencies { }
+// ============================================
+
+// Core Android (Luôn cần)
+implementation("androidx.core:core-ktx:1.12.0")
+implementation("androidx.appcompat:appcompat:1.6.1")
+
+// ViewModel & LiveData (Cho MVVM)
+implementation("androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0")
+implementation("androidx.lifecycle:lifecycle-livedata-ktx:2.7.0")
+implementation("androidx.activity:activity-ktx:1.8.2")
+
+// Coroutines (Async programming)
+implementation("org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3")
+implementation("org.jetbrains.kotlinx:kotlinx-coroutines-core:1.7.3")
+
+// Retrofit (Gọi HTTP API)
+implementation("com.squareup.retrofit2:retrofit:2.9.0")
+implementation("com.squareup.retrofit2:converter-gson:2.9.0")
+implementation("com.squareup.okhttp3:logging-interceptor:4.12.0")
+
+// Gson (Parse JSON)
+implementation("com.google.code.gson:gson:2.10.1")
+
+// ============================================
+// CÁCH DÙNG:
+// 1. Copy toàn bộ code trên
+// 2. Mở file app/build.gradle.kts
+// 3. Tìm block dependencies { }
+// 4. Paste vào trong block đó
+// 5. Sync Gradle (Click "Sync Now")
+// ============================================
+
